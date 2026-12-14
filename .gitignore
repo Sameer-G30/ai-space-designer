@@ -33,3 +33,6 @@ frontend/blob-report/
 
 # Ultralytics scratch downloads (CLIP text encoder, AMP-check model).
 weights/
+
+# Long local phase log. The public GitHub page is README.md.
+README.local.md
