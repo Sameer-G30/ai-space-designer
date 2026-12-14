@@ -11,7 +11,7 @@ PhotoSpace turns a room photo, or a typed room, into a furnished layout that sta
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
 </p>
 
-![Floor plan](./assets/Floor_Plan.png)
+![Dashboard](./assets/Dashboard.png)
 
 ## Table of Contents
 
